@@ -6,6 +6,7 @@
 - [Лабораторная № 2. Линейные модели](lab2/02_linear_models.ipynb)
 - [Лабораторная № 3. Решающее дерево](lab3/03_decision_tree.ipynb)
 - [Лабораторная № 4. Случайный лес](lab4/04_random_forest.ipynb)
+- [Лабораторная № 5. Градиентный бустинг](lab5/05_gradient_boosting.ipynb)
 
 ## Данные и запуск
 
